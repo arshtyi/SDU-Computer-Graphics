@@ -1,6 +1,7 @@
 set_project("lab4")
 set_languages("cxx17")
 add_rules("mode.debug", "mode.release")
+add_rules("plugin.compile_commands.autoupdate", { outputdir = "." })
 set_rundir(os.projectdir())
 set_warnings("all", "extra")
 

@@ -1,6 +1,7 @@
 set_project("lab2")
 set_languages("cxx17")
 add_rules("mode.debug", "mode.release")
+add_rules("plugin.compile_commands.autoupdate", { outputdir = "." })
 
 add_requires("eigen 3", { system = false })
 add_requires("opencv 4", { configs = { shared = true, ffmpeg = false, eigen = false } })

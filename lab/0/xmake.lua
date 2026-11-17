@@ -1,6 +1,7 @@
 set_project("lab0")
 set_languages("cxx17")
 add_rules("mode.debug", "mode.release")
+add_rules("plugin.compile_commands.autoupdate", { outputdir = "." })
 
 add_requires("eigen 3", { system = false })
 

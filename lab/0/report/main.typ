@@ -132,7 +132,7 @@ $
 = 实验步骤与实验结果
 
 + 运行 ```sh example/main.cpp```，练习向量加减、数乘、点积和矩阵运算。其中 $v = (1, 2, 3)$、$w = (1, 0, 0)$ 的点积为 $1$，矩阵乘法结果验证了乘法顺序会影响结果。
-    #raw(block: true, read("../example/main.cpp"), lang: "cpp")
+    #raw(block: true, read("../example/src/main.cpp"), lang: "cpp")
 + 在 ```sh src/main.cpp``` 中定义点、旋转矩阵和平移矩阵，计算组合变换，并保留六位小数输出。
     #raw(block: true, read("../src/main.cpp"), lang: "cpp")
 

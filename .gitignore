@@ -1,6 +1,7 @@
 material
 .xmake
 build
+compile_commands.json
 *.pdf
 *.tar.xz
 .venv
